@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 436" role="img" aria-label="From research question to checked results">
+  <rect x="1" y="1" width="698" height="434" rx="25" fill="#f9fbf8" stroke="#dbe9e0" stroke-width="2"/>
+  <path d="M63 56v325" stroke="#9fb6b0" stroke-width="4"/>
+  <g font-family="Arial,'Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+    <g transform="translate(63 55)">
+      <circle r="23" fill="#fff4df" stroke="#8a541c" stroke-width="2.5"/>
+      <text y="10" font-size="28" text-anchor="middle" fill="#8a541c" font-weight="bold">1</text>
+      <text x="52" y="10" font-size="28" fill="#8a541c" font-weight="bold">YOU</text>
+      <text x="195" y="11" font-size="32" fill="#183f3d">Set access and goals</text>
+    </g>
+    <g transform="translate(63 120)">
+      <circle r="23" fill="#def3e9" stroke="#10675d" stroke-width="2.5"/>
+      <text y="10" font-size="28" text-anchor="middle" fill="#10675d" font-weight="bold">2</text>
+      <text x="52" y="10" font-size="28" fill="#10675d" font-weight="bold">SKILL</text>
+      <text x="195" y="11" font-size="32" fill="#183f3d">Inspect data and search</text>
+    </g>
+    <g transform="translate(63 185)">
+      <circle r="23" fill="#fff4df" stroke="#8a541c" stroke-width="2.5"/>
+      <text y="10" font-size="28" text-anchor="middle" fill="#8a541c" font-weight="bold">3</text>
+      <text x="52" y="10" font-size="28" fill="#8a541c" font-weight="bold">YOU</text>
+      <text x="195" y="11" font-size="32" fill="#183f3d">Choose a study design</text>
+    </g>
+    <g transform="translate(63 250)">
+      <circle r="23" fill="#def3e9" stroke="#10675d" stroke-width="2.5"/>
+      <text y="10" font-size="28" text-anchor="middle" fill="#10675d" font-weight="bold">4</text>
+      <text x="52" y="10" font-size="28" fill="#10675d" font-weight="bold">SKILL</text>
+      <text x="195" y="11" font-size="32" fill="#183f3d">Write code and test</text>
+    </g>
+    <g transform="translate(63 315)">
+      <circle r="23" fill="#fff4df" stroke="#8a541c" stroke-width="2.5"/>
+      <text y="10" font-size="28" text-anchor="middle" fill="#8a541c" font-weight="bold">5</text>
+      <text x="52" y="10" font-size="28" fill="#8a541c" font-weight="bold">YOU</text>
+      <text x="195" y="11" font-size="32" fill="#183f3d">Approve training</text>
+    </g>
+    <g transform="translate(63 380)">
+      <circle r="23" fill="#def3e9" stroke="#10675d" stroke-width="2.5"/>
+      <text y="10" font-size="28" text-anchor="middle" fill="#10675d" font-weight="bold">6</text>
+      <text x="52" y="10" font-size="28" fill="#10675d" font-weight="bold">SKILL</text>
+      <text x="195" y="11" font-size="32" fill="#183f3d">Compare and report</text>
+    </g>
+  </g>
+</svg>

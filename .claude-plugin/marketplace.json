@@ -1,0 +1,17 @@
+{
+  "name": "cohort2model",
+  "owner": {
+    "name": "Jizhou Hu"
+  },
+  "metadata": {
+    "description": "Choose, build and audit clinical prediction models with evidence, researcher decisions and reproducible checks."
+  },
+  "plugins": [
+    {
+      "name": "cohort2model",
+      "source": "./",
+      "description": "Plan and verify clinical prediction studies.",
+      "version": "1.0.0"
+    }
+  ]
+}

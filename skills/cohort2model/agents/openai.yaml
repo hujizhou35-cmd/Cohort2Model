@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cohort2Model"
+  short_description: "Design and audit clinical prediction studies"
+  default_prompt: "Use $cohort2model to plan a clinical prediction study. Ask what data you may see and where computation is allowed before opening files."

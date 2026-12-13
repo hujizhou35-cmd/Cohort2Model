@@ -1,0 +1,13 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "skills/cohort2model/scripts", "examples"]
+addopts = "-ra"
+
+[tool.ruff]
+target-version = "py310"
+line-length = 108
+exclude = ["dist", "work", "build"]
+
+[tool.ruff.lint]
+select = ["E4","E7","E9","F","I","B","UP"]
+ignore = ["B905"]

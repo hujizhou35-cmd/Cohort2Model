@@ -1,0 +1,19 @@
+{
+  "name": "cohort2model",
+  "version": "1.0.0",
+  "description": "Choose, build and audit clinical prediction models with evidence, researcher decisions and reproducible checks.",
+  "author": {
+    "name": "Jizhou Hu",
+    "url": "https://github.com/hujizhou35-cmd"
+  },
+  "homepage": "https://github.com/hujizhou35-cmd/Cohort2Model",
+  "repository": "https://github.com/hujizhou35-cmd/Cohort2Model",
+  "license": "MIT",
+  "keywords": [
+    "clinical-prediction",
+    "machine-learning",
+    "cohort",
+    "agent-skills",
+    "research"
+  ]
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 230" role="img" aria-label="Cohort2Model">
+  <defs><linearGradient id="paper"><stop stop-color="#fbfaf6"/><stop offset="1" stop-color="#e6f4ef"/></linearGradient></defs>
+  <rect x="1" y="1" width="718" height="228" rx="24" fill="url(#paper)" stroke="#d8e7df" stroke-width="2"/>
+  <text x="38" y="75" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="25" letter-spacing="4" fill="#216a60">CLINICAL PREDICTION</text>
+  <text x="32" y="167" font-size="77" letter-spacing="-3" font-family="Georgia,'Times New Roman',serif" fill="#143d3c">Cohort<tspan dx="2" fill="#ae6b24" font-style="italic">2</tspan>Model</text>
+  <g transform="translate(518 30) scale(.33)">
+    <path d="M361 139a157 157 0 1 0 0 234" fill="none" stroke="#1b5751" stroke-width="47" stroke-linecap="round"/>
+    <path d="M167 264h44l36-74 49 130 29-56h46" stroke="#168576" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M401 216l48 48-48 48-48-48z" fill="#c38331"/>
+  </g>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 302" role="img" aria-labelledby="title desc">
+  <title id="title">Who decides and who runs the analysis</title>
+  <desc id="desc">You set access and goals, choose a design and approve training. The Skill checks data and literature, tests code and compares results.</desc>
+  <rect x="1" y="1" width="1278" height="300" rx="22" fill="#f9fbf8" stroke="#ddeae4" stroke-width="2"/>
+  <path d="M139 149H1140" stroke="#96b1a8" stroke-width="4"/>
+  <g text-anchor="middle" font-family="Arial,'Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+    <g transform="translate(165 149)">
+      <path d="M0 0v-34" stroke="#965916" stroke-width="2.5"/>
+      <text y="-90" fill="#965916" font-size="21" font-weight="bold" letter-spacing="2.4">YOU</text>
+      <text y="-51" font-size="28" fill="#183f3d" font-weight="600">Set access &amp; goals</text>
+      <circle r="23" fill="#fff4df" stroke="#965916" stroke-width="2.5"/>
+      <text y="9" font-size="25" font-weight="bold" fill="#965916">1</text>
+      <path d="M87-7l8 7-8 7" stroke="#638980" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(355 149)">
+      <path d="M0 0v34" stroke="#11685f" stroke-width="2.5"/>
+      <text y="64" fill="#11685f" font-size="21" font-weight="bold" letter-spacing="2.4">SKILL</text>
+      <text y="105" font-size="28" fill="#183f3d" font-weight="600">Inspect &amp; search</text>
+      <circle r="23" fill="#dff3eb" stroke="#11685f" stroke-width="2.5"/>
+      <text y="9" font-size="25" font-weight="bold" fill="#11685f">2</text>
+      <path d="M87-7l8 7-8 7" stroke="#638980" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(545 149)">
+      <path d="M0 0v-34" stroke="#965916" stroke-width="2.5"/>
+      <text y="-90" fill="#965916" font-size="21" font-weight="bold" letter-spacing="2.4">YOU</text>
+      <text y="-51" font-size="28" fill="#183f3d" font-weight="600">Choose a design</text>
+      <circle r="23" fill="#fff4df" stroke="#965916" stroke-width="2.5"/>
+      <text y="9" font-size="25" font-weight="bold" fill="#965916">3</text>
+      <path d="M87-7l8 7-8 7" stroke="#638980" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(735 149)">
+      <path d="M0 0v34" stroke="#11685f" stroke-width="2.5"/>
+      <text y="64" fill="#11685f" font-size="21" font-weight="bold" letter-spacing="2.4">SKILL</text>
+      <text y="105" font-size="28" fill="#183f3d" font-weight="600">Code &amp; check</text>
+      <circle r="23" fill="#dff3eb" stroke="#11685f" stroke-width="2.5"/>
+      <text y="9" font-size="25" font-weight="bold" fill="#11685f">4</text>
+      <path d="M87-7l8 7-8 7" stroke="#638980" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(925 149)">
+      <path d="M0 0v-34" stroke="#965916" stroke-width="2.5"/>
+      <text y="-90" fill="#965916" font-size="21" font-weight="bold" letter-spacing="2.4">YOU</text>
+      <text y="-51" font-size="28" fill="#183f3d" font-weight="600">Approve training</text>
+      <circle r="23" fill="#fff4df" stroke="#965916" stroke-width="2.5"/>
+      <text y="9" font-size="25" font-weight="bold" fill="#965916">5</text>
+      <path d="M87-7l8 7-8 7" stroke="#638980" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(1115 149)">
+      <path d="M0 0v34" stroke="#11685f" stroke-width="2.5"/>
+      <text y="64" fill="#11685f" font-size="21" font-weight="bold" letter-spacing="2.4">SKILL</text>
+      <text y="105" font-size="28" fill="#183f3d" font-weight="600">Compare &amp; report</text>
+      <circle r="23" fill="#dff3eb" stroke="#11685f" stroke-width="2.5"/>
+      <text y="9" font-size="25" font-weight="bold" fill="#11685f">6</text>
+    </g>
+  </g>
+</svg>

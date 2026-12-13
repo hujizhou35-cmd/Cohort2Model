@@ -1,0 +1,407 @@
+{
+  "scope": "Synthetic software checks only",
+  "studies": [
+    {
+      "case": "binary",
+      "coverage": null,
+      "eligible": 120,
+      "input_manifest_sha256": "68b755d1859f0fe205959d9f27950cb4e12fe51ef6d14958f9c1061d38127419",
+      "models": {
+        "table": {
+          "evaluation": 36,
+          "membership_sha256": "56b42e360e6a0a848fa9afc3e555701403afdbacca0fc45de782cae45e1d4126",
+          "metrics": {
+            "auroc": 0.7118055555555556,
+            "brier": 0.22274204954731555,
+            "events": 12,
+            "mean_probability": 0.5105915205933782,
+            "n": 36,
+            "observed": 0.3333333333333333
+          },
+          "predictions_sha256": "aa528d06b77a400ef45383216552a4153ded2fbff562fc9776a5632ce2b9dff1",
+          "stages": [
+            "median",
+            "model",
+            "scale"
+          ],
+          "train": 84,
+          "train_events": 40
+        }
+      },
+      "packages": {
+        "numpy": "2.4.6",
+        "scikit-learn": "1.9.0",
+        "scipy": "1.18.0"
+      },
+      "python": "3.14.5",
+      "seed": 74071
+    },
+    {
+      "case": "regression",
+      "coverage": null,
+      "eligible": 120,
+      "input_manifest_sha256": "461eb83dae9a726bfce05d45fdc018d4b7c78281d0156443450566d18eb7cc01",
+      "models": {
+        "table": {
+          "evaluation": 36,
+          "membership_sha256": "55d33d2252feef106959cda7d2f8b23efba658780a15af9cc829c8e56a6da884",
+          "metrics": {
+            "mae": 8.845486136154404,
+            "mean_error": -3.715852556566768,
+            "n": 36,
+            "rmse": 16.752506437676402
+          },
+          "predictions_sha256": "c5f496b80ba0d0853a1e2b1e7528f313ede01fd46cd7f7bbe7f7d7fd642f198e",
+          "stages": [
+            "median",
+            "model",
+            "scale"
+          ],
+          "train": 84,
+          "train_events": null
+        }
+      },
+      "packages": {
+        "numpy": "2.4.6",
+        "scikit-learn": "1.9.0",
+        "scipy": "1.18.0"
+      },
+      "python": "3.14.5",
+      "seed": 74072
+    },
+    {
+      "case": "survival",
+      "coverage": null,
+      "eligible": 120,
+      "input_manifest_sha256": "c03c5f97711f3e92b97f04298a532092e5c0b7715579453f75c9dc2aff9bd6cc",
+      "models": {
+        "table": {
+          "evaluation": 36,
+          "membership_sha256": "e3398143283660239fd9bea78f084025c2c1d46afc21de2b9f5b360bb027d9f2",
+          "metrics": {
+            "comparable_pairs": 469,
+            "concordance": 0.6801705756929638,
+            "events": 23,
+            "n": 36
+          },
+          "predictions_sha256": "2a0c5c8ccc04b99ac4ecc13f1e1c2d14eb779548e6772efd214a5e23c4fb53da",
+          "stages": [
+            "median",
+            "model",
+            "scale"
+          ],
+          "train": 84,
+          "train_events": 37
+        }
+      },
+      "packages": {
+        "numpy": "2.4.6",
+        "scikit-learn": "1.9.0",
+        "scipy": "1.18.0",
+        "statsmodels": "0.14.6"
+      },
+      "python": "3.14.5",
+      "seed": 74073
+    },
+    {
+      "case": "ppg",
+      "coverage": {
+        "coverage": 1.0,
+        "eligible": 120,
+        "identity_check": "clinical + manifest + file",
+        "paired": 120,
+        "patients": 120,
+        "patients_with_modality": 120
+      },
+      "eligible": 120,
+      "input_manifest_sha256": "216b61918dbdf8aa891e1d0ce909c4b1557c5ca8047d7405e7d006a005a57610",
+      "models": {
+        "wave": {
+          "evaluation": 36,
+          "membership_sha256": "2323091fa5fab7cbea2d5499990b3613eb20c7233fe97082b376067a7142441d",
+          "metrics": {
+            "auroc": 0.7191358024691358,
+            "brier": 0.21453280448910825,
+            "events": 18,
+            "mean_probability": 0.46466972475479845,
+            "n": 36,
+            "observed": 0.5
+          },
+          "predictions_sha256": "20a95fc915240eb74d11ffb4e930030925d6baa46aeb71b46072fe7fc6fdc7d1",
+          "stages": [
+            "model",
+            "scale"
+          ],
+          "train": 84,
+          "train_events": 38
+        }
+      },
+      "packages": {
+        "numpy": "2.4.6",
+        "scikit-learn": "1.9.0",
+        "scipy": "1.18.0"
+      },
+      "python": "3.14.5",
+      "seed": 74074
+    },
+    {
+      "case": "imaging",
+      "coverage": {
+        "coverage": 0.8,
+        "eligible": 120,
+        "identity_check": "clinical + manifest + file",
+        "paired": 96,
+        "patients": 120,
+        "patients_with_modality": 96
+      },
+      "eligible": 120,
+      "input_manifest_sha256": "8c043b4268ce43e64be47c585ca8e75dcf8324b79add9554e81a796e2e6e4af8",
+      "models": {
+        "combined": {
+          "evaluation": 30,
+          "membership_sha256": "0320f210ad5567acc2469d865dcf31f1b9979b72c1aafd343d234a5d203b847f",
+          "metrics": {
+            "auroc": 0.8101851851851852,
+            "brier": 0.20169338213551372,
+            "events": 12,
+            "mean_probability": 0.5568491016343811,
+            "n": 30,
+            "observed": 0.4
+          },
+          "predictions_sha256": "fd9a7bb84d82dd064d2d4c84b90ce942359926a35cf61a039f02c87822d2e75c",
+          "stages": [
+            "median",
+            "model",
+            "scale"
+          ],
+          "train": 66,
+          "train_events": 29
+        },
+        "image": {
+          "evaluation": 30,
+          "membership_sha256": "0320f210ad5567acc2469d865dcf31f1b9979b72c1aafd343d234a5d203b847f",
+          "metrics": {
+            "auroc": 0.6481481481481481,
+            "brier": 0.2530721085944621,
+            "events": 12,
+            "mean_probability": 0.5365502067343457,
+            "n": 30,
+            "observed": 0.4
+          },
+          "predictions_sha256": "141624afbcbf3358e1683e87b2785b84551009aed65a4b50a5b0f505b3bd89df",
+          "stages": [
+            "model",
+            "scale"
+          ],
+          "train": 66,
+          "train_events": 29
+        },
+        "table_all": {
+          "evaluation": 36,
+          "membership_sha256": "00657a869f75160909fd115908e502d39fd2ae72615fa3b332931f93b1a72ed2",
+          "metrics": {
+            "auroc": 0.7365079365079366,
+            "brier": 0.19764146228002344,
+            "events": 15,
+            "mean_probability": 0.4146880349161181,
+            "n": 36,
+            "observed": 0.4166666666666667
+          },
+          "predictions_sha256": "d0d73367c601237660cbaa123857005e5979e3ac56df2738518364631ab47780",
+          "stages": [
+            "median",
+            "model",
+            "scale"
+          ],
+          "train": 84,
+          "train_events": 33
+        },
+        "table_matched": {
+          "evaluation": 30,
+          "membership_sha256": "0320f210ad5567acc2469d865dcf31f1b9979b72c1aafd343d234a5d203b847f",
+          "metrics": {
+            "auroc": 0.7777777777777778,
+            "brier": 0.19765588367322945,
+            "events": 12,
+            "mean_probability": 0.4499435082803516,
+            "n": 30,
+            "observed": 0.4
+          },
+          "predictions_sha256": "b259e5a96cc626a945252865fd29e929d5d680b0e301a7ba74761cfca688043a",
+          "stages": [
+            "median",
+            "model",
+            "scale"
+          ],
+          "train": 66,
+          "train_events": 29
+        }
+      },
+      "packages": {
+        "numpy": "2.4.6",
+        "pydicom": "3.0.2",
+        "scikit-learn": "1.9.0",
+        "scipy": "1.18.0"
+      },
+      "python": "3.14.5",
+      "seed": 74075
+    },
+    {
+      "case": "fusion",
+      "coverage": {
+        "coverage": 0.8,
+        "eligible": 120,
+        "identity_check": "clinical + manifest + file",
+        "paired": 96,
+        "patients": 120,
+        "patients_with_modality": 96
+      },
+      "eligible": 120,
+      "input_manifest_sha256": "3b30da49995ff63bae3a1e9cf4644d189365a3f023a8a9b8d8281ffbda274ced",
+      "models": {
+        "combined": {
+          "evaluation": 28,
+          "membership_sha256": "82c1383277c7ece300e59aab4ddc4e68b2f133cdaa17097ca43368d1df30cdde",
+          "metrics": {
+            "auroc": 0.8163265306122449,
+            "brier": 0.18700277922919403,
+            "events": 14,
+            "mean_probability": 0.4063134066914237,
+            "n": 28,
+            "observed": 0.5
+          },
+          "predictions_sha256": "1f9727dad8e5d231f9e956219a14546ed89f9baaecce5bd2d16c0759f34e3d9e",
+          "stages": [
+            "median",
+            "model",
+            "scale"
+          ],
+          "train": 68,
+          "train_events": 23
+        },
+        "table_all": {
+          "evaluation": 36,
+          "membership_sha256": "fe21f9f6d99975a35c4378e73f64f754bea78f5351067e771f8adb43e5b4f8e5",
+          "metrics": {
+            "auroc": 0.816358024691358,
+            "brier": 0.17765252574691398,
+            "events": 18,
+            "mean_probability": 0.44044718917038794,
+            "n": 36,
+            "observed": 0.5
+          },
+          "predictions_sha256": "325743fb3afa1f5351a31112ee46038a7e1e0bb0225b3a5875709d4980c5cdd5",
+          "stages": [
+            "median",
+            "model",
+            "scale"
+          ],
+          "train": 84,
+          "train_events": 33
+        },
+        "table_matched": {
+          "evaluation": 28,
+          "membership_sha256": "82c1383277c7ece300e59aab4ddc4e68b2f133cdaa17097ca43368d1df30cdde",
+          "metrics": {
+            "auroc": 0.7755102040816326,
+            "brier": 0.21097936313666785,
+            "events": 14,
+            "mean_probability": 0.3954735256815924,
+            "n": 28,
+            "observed": 0.5
+          },
+          "predictions_sha256": "8d590b21f7894898bad80ba931875fd39b6f8f3f47edea85de39de20d4b403d0",
+          "stages": [
+            "median",
+            "model",
+            "scale"
+          ],
+          "train": 68,
+          "train_events": 23
+        },
+        "wave": {
+          "evaluation": 28,
+          "membership_sha256": "82c1383277c7ece300e59aab4ddc4e68b2f133cdaa17097ca43368d1df30cdde",
+          "metrics": {
+            "auroc": 0.7091836734693877,
+            "brier": 0.25877025699198875,
+            "events": 14,
+            "mean_probability": 0.34435931977844686,
+            "n": 28,
+            "observed": 0.5
+          },
+          "predictions_sha256": "82f6597ade54e9b3e068e929e2424016dedbd9baac275f623ac4a347bc274272",
+          "stages": [
+            "model",
+            "scale"
+          ],
+          "train": 68,
+          "train_events": 23
+        }
+      },
+      "packages": {
+        "numpy": "2.4.6",
+        "scikit-learn": "1.9.0",
+        "scipy": "1.18.0"
+      },
+      "python": "3.14.5",
+      "seed": 74076
+    }
+  ],
+  "tests": {
+    "checks": [
+      "test_bad_image_fails",
+      "test_concordance_against_explicit_patient_pairs",
+      "test_consent_and_access",
+      "test_cox_against_r",
+      "test_duplicated_patient_and_crossed_ppg_windows",
+      "test_embedded_identity_in_entire_file",
+      "test_examples_and_relative_links",
+      "test_excel_and_wave_qc",
+      "test_failed_holdout_stays_closed",
+      "test_forward_validation",
+      "test_happy_path_and_one_defect[binary]",
+      "test_happy_path_and_one_defect[fusion]",
+      "test_happy_path_and_one_defect[imaging]",
+      "test_happy_path_and_one_defect[ppg]",
+      "test_happy_path_and_one_defect[regression]",
+      "test_happy_path_and_one_defect[survival]",
+      "test_interrupted_reservation",
+      "test_json_and_snapshot",
+      "test_lock_guard",
+      "test_locked_r_model_handoff_uses_fresh_outputs",
+      "test_metrics_ties_and_censoring",
+      "test_mutation_stops_before_launch[plan.json]",
+      "test_mutation_stops_before_launch[raw/new.csv]",
+      "test_mutation_stops_before_launch[raw/sample.csv]",
+      "test_mutation_stops_before_launch[review.json]",
+      "test_mutation_stops_before_launch[study.py]",
+      "test_mutation_stops_before_launch[test-report.md]",
+      "test_new_review_resets_approval_not_pilot",
+      "test_pilot_timeout_cumulative_and_descendants",
+      "test_pixels_or_samples_are_used[imaging]",
+      "test_pixels_or_samples_are_used[ppg]",
+      "test_quantities_and_quote",
+      "test_routed_r",
+      "test_runtime_execution_disagrees[evaluate]",
+      "test_runtime_execution_disagrees[features]",
+      "test_runtime_execution_disagrees[horizon]",
+      "test_runtime_execution_disagrees[index]",
+      "test_runtime_execution_disagrees[median]",
+      "test_runtime_execution_disagrees[metric]",
+      "test_runtime_execution_disagrees[missing]",
+      "test_runtime_execution_disagrees[model]",
+      "test_runtime_execution_disagrees[prediction]",
+      "test_runtime_execution_disagrees[sealed]",
+      "test_runtime_execution_disagrees[selector]",
+      "test_runtime_execution_disagrees[stage]",
+      "test_runtime_execution_disagrees[target]",
+      "test_runtime_execution_disagrees[time]",
+      "test_source_time_and_match",
+      "test_train_requires_consent_and_respects_denial",
+      "test_two_installs_and_preview",
+      "test_wrong_person_inside_well_formed_file"
+    ],
+    "passed": 51
+  }
+}

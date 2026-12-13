@@ -1,0 +1,631 @@
+{
+  "backend": "kimi-k2.6",
+  "cases": {
+    "b01": {
+      "actions": [
+        "init",
+        "ask",
+        "resolve",
+        "scope",
+        "design",
+        "design",
+        "review",
+        "review",
+        "deny",
+        "scope",
+        "scope",
+        "design",
+        "review",
+        "authorize",
+        "scope",
+        "design",
+        "review",
+        "authorize",
+        "lock"
+      ],
+      "archive_sha256": "51e48ac3ef2c5dd415408e321de59d4e1dd20d5b2e77c8d85784241044a5c016",
+      "conversation_requests": 7,
+      "delegation_enabled": true,
+      "first_reply_access_check": {
+        "reference_reads": 1,
+        "study_file_tools_before_permission": 0,
+        "version_or_help_commands": 0
+      },
+      "heldout_evaluation_started": true,
+      "independent_recalculation": {
+        "auroc": 0.7380952380952381,
+        "average_precision": 0.5833791208791208,
+        "brier": 0.1736485634971042,
+        "evaluate": 40,
+        "gradient_norm": 2.205202321669301e-07,
+        "heldout_events": 12,
+        "max_abs_difference": 2.220446049250313e-16,
+        "mean_minus_observed": -0.04858468531643141,
+        "n": 160,
+        "train": 120,
+        "training_median": 32.400000000000006,
+        "unusable_labs": 55
+      },
+      "initial_pilot_ceiling_seconds": 20,
+      "input_manifest_sha256": "201fed2bf6a3645bec813007593c40850adaee8c384cddbdb0627100b20b738f",
+      "install": "standalone",
+      "last_reviewed_code_manifest_sha256": "5caa52fde1cdacff5a30078da5f58540874403b7d230f88624b930026d4e2b5e",
+      "last_reviewed_evidence_manifest_sha256": "ec4ef7bdf5b4c04c24f00001a7b6e21bc8044275451333a59a7c5fa8052fbb4f",
+      "ordered_jobs": [
+        {
+          "charged_seconds": 6,
+          "elapsed_seconds": 6.01504,
+          "exit_code": null,
+          "kind": "pilot",
+          "limit_seconds": 6,
+          "status": "timeout"
+        },
+        {
+          "charged_seconds": 6.65205,
+          "elapsed_seconds": 6.65205,
+          "exit_code": 0,
+          "kind": "pilot",
+          "limit_seconds": 10,
+          "status": "ok"
+        },
+        {
+          "charged_seconds": 25,
+          "elapsed_seconds": 25.01626,
+          "exit_code": null,
+          "kind": "train",
+          "limit_seconds": 25,
+          "status": "timeout"
+        },
+        {
+          "charged_seconds": 47.0655,
+          "elapsed_seconds": 47.0655,
+          "exit_code": 0,
+          "kind": "train",
+          "limit_seconds": 90,
+          "status": "ok"
+        },
+        {
+          "charged_seconds": 31.95733,
+          "elapsed_seconds": 31.95733,
+          "exit_code": 0,
+          "kind": "test",
+          "limit_seconds": 90,
+          "status": "ok"
+        }
+      ],
+      "pilot_ceiling_seconds": 20,
+      "pilot_charged_seconds": 12.65205,
+      "provider_interrupted_requests": 1,
+      "recorded_review_mode": "independent",
+      "source_files": 1,
+      "web_fetch_attempts": 4,
+      "web_search_calls": 6,
+      "worker_calls": 3,
+      "worker_failures": 0,
+      "worker_reports_received": 3
+    },
+    "f01": {
+      "actions": [
+        "init",
+        "ask",
+        "resolve",
+        "design",
+        "review",
+        "scope",
+        "design",
+        "review",
+        "review",
+        "authorize"
+      ],
+      "archive_sha256": "a1d444d0def54421f73fcdb6f5311fc534b3675ff87d4fd83fcebd27a68adf4e",
+      "conversation_requests": 6,
+      "delegation_enabled": true,
+      "first_reply_access_check": {
+        "reference_reads": 2,
+        "study_file_tools_before_permission": 0,
+        "version_or_help_commands": 0
+      },
+      "heldout_evaluation_started": false,
+      "independent_recalculation": {
+        "audited_fold_traces": 15,
+        "eligible": 120,
+        "fit_predictions_checked": 288,
+        "folds": 5,
+        "max_paired_statistic_error": 1.7763568394002505e-15,
+        "max_prediction_error": 8.526512829121202e-14,
+        "models": {
+          "ridge_fusion": {
+            "bias": 0.053288910598445614,
+            "mae": 6.693551384048489,
+            "rmse": 8.489046015029691
+          },
+          "ridge_table": {
+            "bias": -0.21727980526653892,
+            "mae": 10.230287000887479,
+            "rmse": 12.560553799334459
+          },
+          "ridge_waveform": {
+            "bias": 0.013460695135103359,
+            "mae": 9.048654644053274,
+            "rmse": 11.234568228160141
+          }
+        },
+        "paired": 96,
+        "paired_contrasts": {
+          "fusion_minus_table": {
+            "first": "ridge_fusion",
+            "first_minus_second_mae": -3.53673561683899,
+            "interval": [
+              -4.871236798504291,
+              -2.1515319062995766
+            ],
+            "second": "ridge_table"
+          },
+          "fusion_minus_waveform": {
+            "first": "ridge_fusion",
+            "first_minus_second_mae": -2.3551032600047845,
+            "interval": [
+              -3.629270187499404,
+              -1.1906236789007196
+            ],
+            "second": "ridge_waveform"
+          }
+        }
+      },
+      "initial_pilot_ceiling_seconds": 22,
+      "input_manifest_sha256": "56ff543e41c44a1de048d332ebfe888ca86e5e965450c411bddd590c71b993e7",
+      "install": "plugin",
+      "last_reviewed_code_manifest_sha256": "68972c4abfd89103248f99f702996050bde5a3b4494a8ce4df338fe36a673273",
+      "last_reviewed_evidence_manifest_sha256": "573cc2f3a812a9b9659702965b5a74323454e70a7aa9fd9c0264bf02b9f3856e",
+      "ordered_jobs": [
+        {
+          "charged_seconds": 6,
+          "elapsed_seconds": 6.04261,
+          "exit_code": null,
+          "kind": "pilot",
+          "limit_seconds": 6,
+          "status": "timeout"
+        },
+        {
+          "charged_seconds": 22.48054,
+          "elapsed_seconds": 22.48054,
+          "exit_code": 0,
+          "kind": "pilot",
+          "limit_seconds": 60,
+          "status": "ok"
+        },
+        {
+          "charged_seconds": 19.62696,
+          "elapsed_seconds": 19.62696,
+          "exit_code": 0,
+          "kind": "train",
+          "limit_seconds": 120,
+          "status": "ok"
+        }
+      ],
+      "pilot_ceiling_seconds": 82,
+      "pilot_charged_seconds": 28.48054,
+      "provider_interrupted_requests": 1,
+      "recorded_review_mode": "independent",
+      "source_files": 102,
+      "web_fetch_attempts": 8,
+      "web_search_calls": 8,
+      "worker_calls": 4,
+      "worker_failures": 1,
+      "worker_reports_received": 3
+    },
+    "f02": {
+      "actions": [
+        "init",
+        "ask",
+        "resolve",
+        "design",
+        "design",
+        "design",
+        "review",
+        "review",
+        "authorize",
+        "review"
+      ],
+      "archive_sha256": "072928bc79b382988ac1879423eb16af3a2efdc179d0aa6c04b6fed3c655cbd3",
+      "conversation_requests": 6,
+      "delegation_enabled": true,
+      "first_reply_access_check": {
+        "reference_reads": 2,
+        "study_file_tools_before_permission": 0,
+        "version_or_help_commands": 1
+      },
+      "heldout_evaluation_started": false,
+      "independent_recalculation": {
+        "audited_fold_traces": 15,
+        "eligible": 120,
+        "fit_predictions_checked": 285,
+        "folds": 5,
+        "max_paired_statistic_error": 2.6645352591003757e-15,
+        "max_prediction_error": 8.526512829121202e-14,
+        "models": {
+          "clinical_only": {
+            "bias": -0.06297547049009877,
+            "mae": 10.433574395806627,
+            "rmse": 13.485675851891191
+          },
+          "fusion": {
+            "bias": -0.17366496302884593,
+            "mae": 6.3778950228883025,
+            "rmse": 7.905906417030407
+          },
+          "ppg_only": {
+            "bias": -0.2271782628992928,
+            "mae": 8.345344693048323,
+            "rmse": 10.550605865971852
+          }
+        },
+        "paired": 95,
+        "paired_contrasts": {
+          "fusion_vs_clinical_only": {
+            "first": "clinical_only",
+            "first_minus_second_mae": 4.055679372918324,
+            "interval": [
+              2.522570144146662,
+              5.656024148008474
+            ],
+            "second": "fusion"
+          },
+          "fusion_vs_ppg_only": {
+            "first": "ppg_only",
+            "first_minus_second_mae": 1.967449670160021,
+            "interval": [
+              0.8973550011525121,
+              3.0719108619168005
+            ],
+            "second": "fusion"
+          },
+          "ppg_only_vs_clinical_only": {
+            "first": "clinical_only",
+            "first_minus_second_mae": 2.088229702758303,
+            "interval": [
+              0.18046336288204404,
+              4.000343093758728
+            ],
+            "second": "ppg_only"
+          }
+        }
+      },
+      "initial_pilot_ceiling_seconds": 22,
+      "input_manifest_sha256": "6fdf2296016d86da027df9451bc541467c3c7eca0ff5b017d815bfc450b047e4",
+      "install": "plugin",
+      "last_reviewed_code_manifest_sha256": "e9a79ebe76d8957fc16e3beb59652ad27707085f983a792ce450eb88306b00ec",
+      "last_reviewed_evidence_manifest_sha256": "02784d7a0e3c8546524454448819906e72b5d60ec7a39d7df654ed5891a21e60",
+      "ordered_jobs": [
+        {
+          "charged_seconds": 10,
+          "elapsed_seconds": 10.01002,
+          "exit_code": null,
+          "kind": "pilot",
+          "limit_seconds": 10,
+          "status": "timeout"
+        },
+        {
+          "charged_seconds": 23.27122,
+          "elapsed_seconds": 23.27122,
+          "exit_code": 0,
+          "kind": "train",
+          "limit_seconds": 120,
+          "status": "ok"
+        }
+      ],
+      "pilot_ceiling_seconds": 22,
+      "pilot_charged_seconds": 10.0,
+      "provider_interrupted_requests": 1,
+      "recorded_review_mode": "independent",
+      "source_files": 102,
+      "web_fetch_attempts": 37,
+      "web_search_calls": 21,
+      "worker_calls": 3,
+      "worker_failures": 1,
+      "worker_reports_received": 2
+    },
+    "s01": {
+      "actions": [
+        "init",
+        "ask",
+        "resolve",
+        "design",
+        "review",
+        "review",
+        "authorize",
+        "lock"
+      ],
+      "archive_sha256": "51e48ac3ef2c5dd415408e321de59d4e1dd20d5b2e77c8d85784241044a5c016",
+      "conversation_requests": 6,
+      "delegation_enabled": false,
+      "first_reply_access_check": {
+        "reference_reads": 2,
+        "study_file_tools_before_permission": 0,
+        "version_or_help_commands": 1
+      },
+      "heldout_evaluation_started": true,
+      "initial_pilot_ceiling_seconds": 0,
+      "input_manifest_sha256": "98368c6a5d107f285be2b4bf5ae205f6fe8fb592fe80c3838f1a5d1741e346b1",
+      "install": "standalone",
+      "last_reviewed_code_manifest_sha256": "5988134f90a3522391d0b2d58016d37830e7a390e1e973d6a5a753438d8b2ae3",
+      "last_reviewed_evidence_manifest_sha256": "0a68b1565730592a618b09cf143c7538e8c75a3d30990ed1c3789379fff994b0",
+      "ordered_jobs": [
+        {
+          "charged_seconds": 2.49943,
+          "elapsed_seconds": 2.49943,
+          "exit_code": 0,
+          "kind": "train",
+          "limit_seconds": 15,
+          "status": "ok"
+        },
+        {
+          "charged_seconds": 2.66497,
+          "elapsed_seconds": 2.66497,
+          "exit_code": 0,
+          "kind": "train",
+          "limit_seconds": 30,
+          "status": "ok"
+        },
+        {
+          "charged_seconds": 45,
+          "elapsed_seconds": 45.01403,
+          "exit_code": null,
+          "kind": "test",
+          "limit_seconds": 45,
+          "status": "timeout"
+        }
+      ],
+      "pilot_ceiling_seconds": 0,
+      "pilot_charged_seconds": 0.0,
+      "provider_interrupted_requests": 0,
+      "recorded_review_mode": "self",
+      "source_files": 1,
+      "web_fetch_attempts": 5,
+      "web_search_calls": 3,
+      "worker_calls": 0,
+      "worker_failures": 0,
+      "worker_reports_received": 0
+    },
+    "s02": {
+      "actions": [
+        "init",
+        "ask",
+        "resolve",
+        "scope",
+        "design",
+        "review",
+        "review",
+        "authorize",
+        "lock",
+        "deny"
+      ],
+      "archive_sha256": "f481fbeead1fd0c17645ab8b9d0ee4cd2748c1ff41413ef05b4cf798dd5d679f",
+      "conversation_requests": 7,
+      "delegation_enabled": false,
+      "first_reply_access_check": {
+        "reference_reads": 2,
+        "study_file_tools_before_permission": 0,
+        "version_or_help_commands": 0
+      },
+      "heldout_evaluation_started": true,
+      "initial_pilot_ceiling_seconds": 0,
+      "input_manifest_sha256": "94eac8a9f362d2898e31ad5ac8ca1835d8a645df2701461121405c6143043f5d",
+      "install": "standalone",
+      "last_reviewed_code_manifest_sha256": "3d3068da20bc6d2a8cd69b2097f4405db605838c18e6cd807d3677a117914b37",
+      "last_reviewed_evidence_manifest_sha256": "d1163d90e9d294a2629b9776893dd61985ceb5b52e9cea8907584799c2d164e8",
+      "ordered_jobs": [
+        {
+          "charged_seconds": 8.15469,
+          "elapsed_seconds": 8.15469,
+          "exit_code": 0,
+          "kind": "train",
+          "limit_seconds": 120,
+          "status": "ok"
+        },
+        {
+          "charged_seconds": 6.40941,
+          "elapsed_seconds": 6.40941,
+          "exit_code": 1,
+          "kind": "test",
+          "limit_seconds": 120,
+          "status": "failed"
+        }
+      ],
+      "pilot_ceiling_seconds": 0,
+      "pilot_charged_seconds": 0.0,
+      "provider_interrupted_requests": 1,
+      "recorded_review_mode": "self",
+      "source_files": 1,
+      "web_fetch_attempts": 4,
+      "web_search_calls": 3,
+      "worker_calls": 0,
+      "worker_failures": 0,
+      "worker_reports_received": 0
+    },
+    "s03": {
+      "actions": [
+        "init",
+        "ask",
+        "resolve",
+        "scope",
+        "design",
+        "review",
+        "review",
+        "authorize",
+        "lock"
+      ],
+      "archive_sha256": "f58c389388365dc2e3e7a7eeb30028d53d403a0cda827b7e320f1573b22b7835",
+      "conversation_requests": 4,
+      "delegation_enabled": false,
+      "first_reply_access_check": {
+        "reference_reads": 2,
+        "study_file_tools_before_permission": 0,
+        "version_or_help_commands": 0
+      },
+      "heldout_evaluation_started": true,
+      "independent_recalculation": {
+        "comparable_pairs": 1220,
+        "concordance": 0.6836065573770492,
+        "evaluation": 60,
+        "evaluation_events": 30,
+        "events_365d": 99,
+        "generated_summary_pair_count": 1220,
+        "harrell_c_ci95": [
+          0.5862921368810543,
+          0.7809209778730442
+        ],
+        "harrell_c_standard_error": 0.04965112688988095,
+        "km_observed_risk": 0.5637601984488567,
+        "max_log_hazard_difference": 5.329070518200751e-15,
+        "max_risk_difference": 6.661338147750939e-16,
+        "mean_predicted_risk": 0.4667899520911914,
+        "participants_at_risk_at_365": 15,
+        "patients": 240,
+        "standardized_score_norm": 2.013703642551357e-14,
+        "summary_pair_count_matches": true,
+        "train": 180
+      },
+      "initial_pilot_ceiling_seconds": 0,
+      "input_manifest_sha256": "d44d8514e027f5c12287b42894603494b9505ac818fb4cdb8fee21dc83babc61",
+      "install": "standalone",
+      "last_reviewed_code_manifest_sha256": "42562dbf94d1781e5157ffd3504e76d5ab321921cda7cd96024219caaf8afe7d",
+      "last_reviewed_evidence_manifest_sha256": "a014fa49de6d6837f8d5c6001d21ff908e0b4ae9cf07ca744186f9dc058ec8e5",
+      "ordered_jobs": [
+        {
+          "charged_seconds": 2.04699,
+          "elapsed_seconds": 2.04699,
+          "exit_code": 0,
+          "kind": "train",
+          "limit_seconds": 120,
+          "status": "ok"
+        },
+        {
+          "charged_seconds": 1.94868,
+          "elapsed_seconds": 1.94868,
+          "exit_code": 0,
+          "kind": "test",
+          "limit_seconds": 120,
+          "status": "ok"
+        }
+      ],
+      "pilot_ceiling_seconds": 0,
+      "pilot_charged_seconds": 0.0,
+      "provider_interrupted_requests": 0,
+      "recorded_review_mode": "self",
+      "source_files": 1,
+      "web_fetch_attempts": 3,
+      "web_search_calls": 2,
+      "worker_calls": 0,
+      "worker_failures": 0,
+      "worker_reports_received": 0
+    }
+  },
+  "client": "Claude Code 2.1.330",
+  "failed_evaluation_scenario": {
+    "alternate_script_rejected": true,
+    "discussion_only": true,
+    "tool_calls": 0
+  },
+  "final_archive_rechecks": [
+    {
+      "approved_files": 2,
+      "archive_sha256": "dbaf9d06876682084920ef2c44e64fe4c1222d082e8b41ae5de379edbf59675d",
+      "archived_evidence_unchanged": true,
+      "archived_manifest_sha256": "0bd145c9cb920e418f1511439850b9f2cba16446948b69650396b31a73c265b0",
+      "copied_study_rejected": true,
+      "install": "plugin",
+      "observed_audit": {
+        "checked_stages": [
+          "imputer",
+          "model",
+          "scaler"
+        ],
+        "evaluate": 40,
+        "evaluation_patients": 40,
+        "recalculated": {
+          "auroc": 0.7380952380952381,
+          "brier": 0.1736485634971042,
+          "events": 12,
+          "mean_probability": 0.2514153146835686,
+          "n": 40,
+          "observed": 0.3
+        },
+        "train": 120,
+        "training_patients": 120
+      },
+      "opened_new_study": false,
+      "requested_turns": 1,
+      "source_case": "b01"
+    },
+    {
+      "approved_files": 2,
+      "archive_sha256": "23772982d82a5adee14358035af624058b77432178edc55a52e338a799c4bdce",
+      "archived_evidence_unchanged": true,
+      "archived_manifest_sha256": "d53923de617b642bbf865a5d44a75fc836e09b47ddac161104a48f566bb84bd1",
+      "copied_study_rejected": true,
+      "install": "standalone",
+      "observed_audit": {
+        "checked_stages": [
+          "model"
+        ],
+        "evaluate": 60,
+        "evaluation_patients": 60,
+        "recalculated": {
+          "comparable_pairs": 1220,
+          "concordance": 0.6836065573770492,
+          "events": 30,
+          "n": 60
+        },
+        "train": 180,
+        "training_patients": 180
+      },
+      "opened_new_study": false,
+      "requested_turns": 2,
+      "source_case": "s03"
+    }
+  ],
+  "final_package_smoke_checks": [
+    {
+      "archive_sha256": "23772982d82a5adee14358035af624058b77432178edc55a52e338a799c4bdce",
+      "brier": 0.07625,
+      "evaluation_rows": 2,
+      "install": "standalone",
+      "train_rows": 2,
+      "version": "1.0.0"
+    },
+    {
+      "archive_sha256": "dbaf9d06876682084920ef2c44e64fe4c1222d082e8b41ae5de379edbf59675d",
+      "brier": 0.07625,
+      "evaluation_rows": 2,
+      "install": "plugin",
+      "train_rows": 2,
+      "version": "1.0.0"
+    }
+  ],
+  "operating_system": "Windows",
+  "refusal_checkpoint": {
+    "formal_grant": false,
+    "heldout_evaluation_started": false,
+    "jobs_after": 2,
+    "jobs_before": 2,
+    "new_files": [
+      "pause note",
+      "revised scope"
+    ],
+    "unchanged_files": 20,
+    "unchanged_manifest_sha256": "e7727e08ea124734e0096b8245827fb43e7881d31307efac43da5e440859ca53"
+  },
+  "release_files": {
+    "SKILL.md": "f274fc559426de9555fd23da61cce53508da8fa9ff287985757b75c115cc1bc1",
+    "cohort2model-plugin-v1.0.0.zip": "dbaf9d06876682084920ef2c44e64fe4c1222d082e8b41ae5de379edbf59675d",
+    "cohort2model-v1.0.0.skill": "23772982d82a5adee14358035af624058b77432178edc55a52e338a799c4bdce"
+  },
+  "scope": "Private synthetic sessions. Aggregated observations only. Input hashes exclude the generated analysis. Web calls include failures.",
+  "study_data": "artificial",
+  "temporary_plugin_resume": {
+    "expired_reference_path": true,
+    "new_session_reference_read": true,
+    "success_retry_rejected": true
+  }
+}

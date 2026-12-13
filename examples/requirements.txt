@@ -1,0 +1,9 @@
+# Examples and tests only. The installed Skill has no required ML framework.
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.4
+statsmodels>=0.14.4
+pydicom>=3.0
+openpyxl>=3.1
+psutil>=5.9
+pytest>=8

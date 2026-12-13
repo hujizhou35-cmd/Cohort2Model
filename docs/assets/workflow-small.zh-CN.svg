@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 436" role="img" aria-label="从研究问题到可复跑结果">
+  <rect x="1" y="1" width="698" height="434" rx="25" fill="#f9fbf8" stroke="#dbe9e0" stroke-width="2"/>
+  <path d="M63 56v325" stroke="#9fb6b0" stroke-width="4"/>
+  <g font-family="Arial,'Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+    <g transform="translate(63 55)">
+      <circle r="23" fill="#fff4df" stroke="#8a541c" stroke-width="2.5"/>
+      <text y="10" font-size="28" text-anchor="middle" fill="#8a541c" font-weight="bold">1</text>
+      <text x="52" y="10" font-size="28" fill="#8a541c" font-weight="bold">研究者</text>
+      <text x="222" y="11" font-size="32" fill="#183f3d">约定权限与目标</text>
+    </g>
+    <g transform="translate(63 120)">
+      <circle r="23" fill="#def3e9" stroke="#10675d" stroke-width="2.5"/>
+      <text y="10" font-size="28" text-anchor="middle" fill="#10675d" font-weight="bold">2</text>
+      <text x="52" y="10" font-size="28" fill="#10675d" font-weight="bold">建模助手</text>
+      <text x="222" y="11" font-size="32" fill="#183f3d">读数据，查证据</text>
+    </g>
+    <g transform="translate(63 185)">
+      <circle r="23" fill="#fff4df" stroke="#8a541c" stroke-width="2.5"/>
+      <text y="10" font-size="28" text-anchor="middle" fill="#8a541c" font-weight="bold">3</text>
+      <text x="52" y="10" font-size="28" fill="#8a541c" font-weight="bold">研究者</text>
+      <text x="222" y="11" font-size="32" fill="#183f3d">选择研究方案</text>
+    </g>
+    <g transform="translate(63 250)">
+      <circle r="23" fill="#def3e9" stroke="#10675d" stroke-width="2.5"/>
+      <text y="10" font-size="28" text-anchor="middle" fill="#10675d" font-weight="bold">4</text>
+      <text x="52" y="10" font-size="28" fill="#10675d" font-weight="bold">建模助手</text>
+      <text x="222" y="11" font-size="32" fill="#183f3d">写代码，做检查</text>
+    </g>
+    <g transform="translate(63 315)">
+      <circle r="23" fill="#fff4df" stroke="#8a541c" stroke-width="2.5"/>
+      <text y="10" font-size="28" text-anchor="middle" fill="#8a541c" font-weight="bold">5</text>
+      <text x="52" y="10" font-size="28" fill="#8a541c" font-weight="bold">研究者</text>
+      <text x="222" y="11" font-size="32" fill="#183f3d">确认训练与预算</text>
+    </g>
+    <g transform="translate(63 380)">
+      <circle r="23" fill="#def3e9" stroke="#10675d" stroke-width="2.5"/>
+      <text y="10" font-size="28" text-anchor="middle" fill="#10675d" font-weight="bold">6</text>
+      <text x="52" y="10" font-size="28" fill="#10675d" font-weight="bold">建模助手</text>
+      <text x="222" y="11" font-size="32" fill="#183f3d">比较并交付结果</text>
+    </g>
+  </g>
+</svg>

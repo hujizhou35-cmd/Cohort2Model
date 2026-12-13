@@ -1,0 +1,35 @@
+# Raw inputs and multimodal studies
+
+First confirm formats, permitted readers, patient and encounter keys, recording time, modality availability, measurement equipment, calibration, intended deployment and permitted previews. Headers, filenames, overlays and burned-in annotations may disclose identity. Keep derived fingerprints and manifests local. Do not send sample images to external services without separate approval.
+
+## Waveforms
+
+- Inspect raw numeric samples, metadata and synchronized channels. Confirm channel names, physical units versus ADC values, gain, offset, sampling clock, duration, interruptions, lead/sensor placement and annotation source. Inspect waveform quality only within the agreed access scope.
+- For small numeric CSV/TSV segments use `c2m.py signal raw/segment.csv --time second --channel ppg --hz 100`. Replace the example rate. Add `--rails LO HI` only for known sensor limits. The summary counts flat pairs, intervals above 1.5 nominal periods and observed median rate. These are flags, not automatic exclusion thresholds. Confirm clock gaps separately from amplitude artifacts. For other formats generate a reader from the current format documentation such as [WFDB](https://wfdb.readthedocs.io/en/latest/io.html). Test units and one known duration against an independent calculation.
+- Establish the patient/time split **before** segmenting. Track source, start, end, anchor, label interval, overlapping windows, quality flags and exclusions. Check duplicated segments across patients and sites. For prospective use, avoid filters, interpolation, normalization or synchronization that look into the future. Explain boundary handling, downsampling with anti-aliasing, frequency choices, missing spans and flat lines. Compare retaining with flags, quality-weighted modeling or validated exclusion. Report pre/post counts by patient and device.
+- Ask what calibration a future user actually has. Define any permitted calibration prefix, measurements, timing, alignment and forbidden target access. Evaluate calibrated and uncalibrated claims separately. Never tune lag on a future reference channel or normalize a current window with unseen future samples.
+- Offer interpretable morphology, beat or frequency features with a simple baseline and, when justified, convolutional/temporal models or verified pretrained encoders. Compare raw and processed signals, document shapes, masks, receptive field, padding, augmentations and inference window. Aggregate at the declared prediction unit. Use patient-level uncertainty when windows cluster.
+
+## Medical images
+
+- Inspect a permitted file's **decoded pixel array**. `c2m.py dicom raw/image.dcm` reports shape, stored intensity statistics, spacing, direction, position, time presence and local hashes. An unreadable transfer syntax needs the appropriate codec or a different approved reader. See [pydicom pixel handling](https://pydicom.github.io/pydicom/stable/guides/user/working_with_pixel_data.html). A series requires additional code. A valid header alone cannot verify image content, timing or privacy.
+- Group by patient, study, series and acquisition. Check duplicated instances and pixel content, expected anatomy and modality, acquisition versus reporting time, reconstruction kernel, scanner differences and orientation. Reconstruct volumes from physical coordinates and direction cosines, check slice separation and missing slices. Do not depend on file order. For NIfTI or other formats verify the affine and units against the actual source. Verify spatial alignment of images and masks and whether those masks would exist at prediction time.
+- Choose preprocessing for the modality. Consider physical rescaling and windowing, orientation, spacing, interpolation appropriate to image versus categorical mask, padding and intensity normalization. Avoid irreversible cropping without a visual/quantitative QC step. Fit learned preprocessing on training only. Keep patient groups intact before patches, slices and augmentation. Record voxel-to-original coordinates, channel order and source artifacts.
+- Compare simple prespecified features, suitably validated radiomics, frozen encoders, fine-tuned 2D or 3D networks as defensible. Check licenses, pretraining population overlap, hardware, site shift and calibration. Include a shortcut check for overlays, scanner/site labels or treatment artifacts. Report patient-level performance for a patient-level question.
+
+## Linkage and fusion
+
+Before reporting even preliminary coverage, reconcile **three sources** where available. Compare both patient and encounter in the clinical row, recording manifest and every corresponding raw-file row or header. A file can be internally consistent yet belong to another patient. Check the entire file for mixed identities, record conflicts individually, and never repair them by majority vote. For CSV/TSV files with both keys, use `C2M match pairs.json --file-keys participant visit` with the actual column names and a project-relative `file` for each manifest item. When embedded keys do not exist, verify provenance using an approved source mapping and disclose the weaker evidence.
+
+Create one registry of eligible prediction occasions. Link by approved patient, encounter and time rules. Reconcile duplicate IDs, repeated visits, conflicting clocks, one-to-many acquisitions and missing modalities before choosing a “nearest” record. Describe whether acquisition end **and** availability precede the decision. Use `match` from [verification](verification.md) on one selected item per occasion after disambiguation. Diagnose unmatched, late, wrong-visit and low-quality cases separately.
+
+Give the researcher two denominators. One measures performance on the same people with every modality. The other describes reach in the intended population, including those missing a modality. Compare table alone, signal or image alone, and fusion with the **same** eligible IDs, outcome, split, budget rationale and metric. If meaningful, also fit a table-only alternative on the larger cohort and label it separately.
+
+| Candidate | When it helps | What to check |
+| --- | --- | --- |
+| Concatenate extracted features | Small or moderate paired cohort, auditable measurements | Feature scaling, missingness and reliability of extraction |
+| Combine representations | Enough paired data for interactions | Alignment, capacity, pretraining provenance and whether the embedding used labels |
+| Combine predictions | Separate modalities, different models or explicit fallback | Train a stacker using out-of-fold predictions. Calibrate in development. |
+| Modality-aware fallback | Real deployment includes absent signals or images | Missing-pattern evaluation, selection bias and whether acquisition depends on care decisions |
+
+Keep the unpaired cohort visible. Report coverage by site, time and outcome where permitted. Use paired comparisons and patient-level intervals on shared records. Never infer a benefit from different populations alone.
